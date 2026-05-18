@@ -52,6 +52,4 @@ database=# DROP SCHEMA iso CASCADE;
 
 ## Contributing
 
-Seeking exonyms and endonyms in various languages.
-
-I'd like to confirm that my model is accurate for languages o
+All of the naming thus far has been in English, I'm intending on extending this project to clean up the English naming and include all endonyms. Additionally, I'm more than happy to accept PRs for exonyms in any languages that aren't currently included.
