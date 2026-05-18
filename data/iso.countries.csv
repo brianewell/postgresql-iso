@@ -1,0 +1,250 @@
+lang,code,num,name
+en,ad,20,Andorra
+en,ae,784,United Arab Emirates (the)
+en,af,4,Afghanistan
+en,ag,28,Antigua and Barbuda
+en,ai,660,Anguilla
+en,al,8,Albania
+en,am,51,Armenia
+en,ao,24,Angola
+en,aq,10,Antarctica
+en,ar,32,Argentina
+en,as,16,American Samoa
+en,at,40,Austria
+en,au,36,Australia
+en,aw,533,Aruba
+en,ax,248,Åland Islands
+en,az,31,Azerbaijan
+en,ba,70,Bosnia and Herzegovina
+en,bb,52,Barbados
+en,bd,50,Bangladesh
+en,be,56,Belgium
+en,bf,854,Burkina Faso
+en,bg,100,Bulgaria
+en,bh,48,Bahrain
+en,bi,108,Burundi
+en,bj,204,Benin
+en,bl,652,Saint Barthélemy
+en,bm,60,Bermuda
+en,bn,96,Brunei Darussalam
+en,bo,68,Bolivia (Plurinational State of)
+en,bq,535,"Bonaire, Sint Eustatius and Saba"
+en,br,76,Brazil
+en,bs,44,Bahamas (the)
+en,bt,64,Bhutan
+en,bv,74,Bouvet Island
+en,bw,72,Botswana
+en,by,112,Belarus
+en,bz,84,Belize
+en,ca,124,Canada
+en,cc,166,Cocos (Keeling) Islands (the)
+en,cd,180,Congo (the Democratic Republic of the)
+en,cf,140,Central African Republic (the)
+en,cg,178,Congo (the)
+en,ch,756,Switzerland
+en,ci,384,Côte d'Ivoire
+en,ck,184,Cook Islands (the)
+en,cl,152,Chile
+en,cm,120,Cameroon
+en,cn,156,China
+en,co,170,Colombia
+en,cr,188,Costa Rica
+en,cu,192,Cuba
+en,cv,132,Cabo Verde
+en,cw,531,Curaçao
+en,cx,162,Christmas Island
+en,cy,196,Cyprus
+en,cz,203,Czech Republic
+en,de,276,Germany
+en,dj,262,Djibouti
+en,dk,208,Denmark
+en,dm,212,Dominica
+en,do,214,Dominican Republic (the)
+en,dz,12,Algeria
+en,ec,218,Ecuador
+en,ee,233,Estonia
+en,eg,818,Egypt
+en,eh,732,Western Sahara*
+en,er,232,Eritrea
+en,es,724,Spain
+en,et,231,Ethiopia
+en,fi,246,Finland
+en,fj,242,Fiji
+en,fk,238,Falkland Islands (the) [Malvinas]
+en,fm,583,Micronesia (Federated States of)
+en,fo,234,Faroe Islands (the)
+en,fr,250,France
+en,ga,266,Gabon
+en,gb,826,United Kingdom of Great Britain and Northern Ireland (the)
+en,gd,308,Grenada
+en,ge,268,Georgia
+en,gf,254,French Guiana
+en,gg,831,Guernsey
+en,gh,288,Ghana
+en,gi,292,Gibraltar
+en,gl,304,Greenland
+en,gm,270,Gambia (the)
+en,gn,324,Guinea
+en,gp,312,Guadeloupe
+en,gq,226,Equatorial Guinea
+en,gr,300,Greece
+en,gs,239,South Georgia and the South Sandwich Islands
+en,gt,320,Guatemala
+en,gu,316,Guam
+en,gw,624,Guinea-Bissau
+en,gy,328,Guyana
+en,hk,344,Hong Kong
+en,hm,334,Heard Island and McDonald Islands
+en,hn,340,Honduras
+en,hr,191,Croatia
+en,ht,332,Haiti
+en,hu,348,Hungary
+en,id,360,Indonesia
+en,ie,372,Ireland
+en,il,376,Israel
+en,im,833,Isle of Man
+en,in,356,India
+en,io,86,British Indian Ocean Territory (the)
+en,iq,368,Iraq
+en,ir,364,Iran (Islamic Republic of)
+en,is,352,Iceland
+en,it,380,Italy
+en,je,832,Jersey
+en,jm,388,Jamaica
+en,jo,400,Jordan
+en,jp,392,Japan
+en,ke,404,Kenya
+en,kg,417,Kyrgyzstan
+en,kh,116,Cambodia
+en,ki,296,Kiribati
+en,km,174,Comoros (the)
+en,kn,659,Saint Kitts and Nevis
+en,kp,408,Korea (the Democratic People's Republic of)
+en,kr,410,Korea (the Republic of)
+en,kw,414,Kuwait
+en,ky,136,Cayman Islands (the)
+en,kz,398,Kazakhstan
+en,la,418,Lao People's Democratic Republic (the)
+en,lb,422,Lebanon
+en,lc,662,Saint Lucia
+en,li,438,Liechtenstein
+en,lk,144,Sri Lanka
+en,lr,430,Liberia
+en,ls,426,Lesotho
+en,lt,440,Lithuania
+en,lu,442,Luxembourg
+en,lv,428,Latvia
+en,ly,434,Libya
+en,ma,504,Morocco
+en,mc,492,Monaco
+en,md,498,Moldova (the Republic of)
+en,me,499,Montenegro
+en,mf,663,Saint Martin (French part)
+en,mg,450,Madagascar
+en,mh,584,Marshall Islands (the)
+en,mk,807,North Macedonia
+en,ml,466,Mali
+en,mm,104,Myanmar
+en,mn,496,Mongolia
+en,mo,446,Macao
+en,mp,580,Northern Mariana Islands (the)
+en,mq,474,Martinique
+en,mr,478,Mauritania
+en,ms,500,Montserrat
+en,mt,470,Malta
+en,mu,480,Mauritius
+en,mv,462,Maldives
+en,mw,454,Malawi
+en,mx,484,Mexico
+en,my,458,Malaysia
+en,mz,508,Mozambique
+en,na,516,Namibia
+en,nc,540,New Caledonia
+en,ne,562,Niger (the)
+en,nf,574,Norfolk Island
+en,ng,566,Nigeria
+en,ni,558,Nicaragua
+en,nl,528,Netherlands (Kingdom of the)
+en,no,578,Norway
+en,np,524,Nepal
+en,nr,520,Nauru
+en,nu,570,Niue
+en,nz,554,New Zealand
+en,om,512,Oman
+en,pa,591,Panama
+en,pe,604,Peru
+en,pf,258,French Polynesia
+en,pg,598,Papua New Guinea
+en,ph,608,Philippines (the)
+en,pk,586,Pakistan
+en,pl,616,Poland
+en,pm,666,Saint Pierre and Miquelon
+en,pn,612,Pitcairn
+en,pr,630,Puerto Rico
+en,ps,275,"Palestine, State of"
+en,pt,620,Portugal
+en,pw,585,Palau
+en,py,600,Paraguay
+en,qa,634,Qatar
+en,re,638,Réunion
+en,ro,642,Romania
+en,rs,688,Serbia
+en,ru,643,Russian Federation (the)
+en,rw,646,Rwanda
+en,sa,682,Saudi Arabia
+en,sb,90,Solomon Islands
+en,sc,690,Seychelles
+en,sd,729,Sudan (the)
+en,se,752,Sweden
+en,sg,702,Singapore
+en,sh,654,"Saint Helena, Ascension and Tristan da Cunha"
+en,si,705,Slovenia
+en,sj,744,Svalbard and Jan Mayen
+en,sk,703,Slovakia
+en,sl,694,Sierra Leone
+en,sm,674,San Marino
+en,sn,686,Senegal
+en,so,706,Somalia
+en,sr,740,Suriname
+en,ss,728,South Sudan
+en,st,678,Sao Tome and Principe
+en,sv,222,El Salvador
+en,sx,534,Sint Maarten (Dutch part)
+en,sy,760,Syrian Arab Republic (the)
+en,sz,748,Eswatini
+en,tc,796,Turks and Caicos Islands (the)
+en,td,148,Chad
+en,tf,260,French Southern Territories (the)
+en,tg,768,Togo
+en,th,764,Thailand
+en,tj,762,Tajikistan
+en,tk,772,Tokelau
+en,tl,626,Timor-Leste
+en,tm,795,Turkmenistan
+en,tn,788,Tunisia
+en,to,776,Tonga
+en,tr,792,Türkiye
+en,tt,780,Trinidad and Tobago
+en,tv,798,Tuvalu
+en,tw,158,Taiwan (Republic of China)
+en,tz,834,"Tanzania, the United Republic of"
+en,ua,804,Ukraine
+en,ug,800,Uganda
+en,um,581,United States Minor Outlying Islands (the)
+en,us,840,United States of America (the)
+en,uy,858,Uruguay
+en,uz,860,Uzbekistan
+en,va,336,Holy See (the)
+en,vc,670,Saint Vincent and the Grenadines
+en,ve,862,Venezuela (Bolivarian Republic of)
+en,vg,92,Virgin Islands (British)
+en,vi,850,Virgin Islands (U.S.)
+en,vn,704,Viet Nam
+en,vu,548,Vanuatu
+en,wf,876,Wallis and Futuna
+en,ws,882,Samoa
+en,ye,887,Yemen
+en,yt,175,Mayotte
+en,za,710,South Africa
+en,zm,894,Zambia
+en,zw,716,Zimbabwe

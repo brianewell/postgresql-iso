@@ -1,0 +1,156 @@
+lang,code,minor_unit,num,name
+en,aed,2,784,United Arab Emirates Dirham
+en,afn,2,971,Afghan Afghani
+en,all,2,8,Albanian Lek
+en,amd,2,51,Armenian Dram
+en,aoa,2,973,Angolan Kwanza
+en,ars,2,32,Argentine Peso
+en,aud,2,36,Australian Dollar
+en,awg,2,533,Aruban Florin
+en,azn,2,944,Azerbaijani Manat
+en,bam,2,977,Bosnia and Herzegovina Convertible Mark
+en,bbd,2,52,Barbados Dollar
+en,bdt,2,50,Bangladeshi Taka
+en,bhd,3,48,Bahraini Dinar
+en,bif,0,108,Burundian Franc
+en,bmd,2,60,Bermudian Dollar
+en,bnd,2,96,Brunei Dollar
+en,bob,2,68,Boliviano
+en,brl,2,986,Brazilian Real
+en,bsd,2,44,Bahamian Dollar
+en,btn,2,64,Bhutanese Ngultrum
+en,bwp,2,72,Botswana Pula
+en,byn,2,933,Belarusian Ruble
+en,bzd,2,84,Belize Dollar
+en,cad,2,124,Canadian Dollar
+en,cdf,2,976,Congolese Franc
+en,chf,2,756,Swiss Franc
+en,clp,0,152,Chilean Peso
+en,cny,2,156,Renminbi
+en,cop,2,170,Colombian Peso
+en,crc,2,188,Costa Rican Colon
+en,cup,2,192,Cuban Peso
+en,cve,2,132,Cape Verdean Escudo
+en,czk,2,203,Czech Koruna
+en,djf,0,262,Djiboutian Franc
+en,dkk,2,208,Danish Krone
+en,dop,2,214,Dominican Peso
+en,dzd,2,12,Algerian Dinar
+en,egp,2,818,Egyptian Pound
+en,ern,2,232,Eritrean Nakfa
+en,etb,2,230,Ethiopian Birr
+en,eur,2,978,Euro
+en,fjd,2,242,Fiji Dollar
+en,fkp,2,238,Falkland Islands Pound
+en,gbp,2,826,Pound Sterling
+en,gel,2,981,Georgian Lari
+en,ghs,2,936,Ghanaian Cedi
+en,gip,2,292,Gibraltar Pound
+en,gmd,2,270,Gambian Dalasi
+en,gnf,0,324,Guinean Franc
+en,gtq,2,320,Guatemalan Quetzal
+en,gyd,2,328,Guyanese Dollar
+en,hkd,2,344,Hong Kong Dollar
+en,hnl,2,340,Honduran Lempira
+en,htg,2,332,Haitian Gourde
+en,huf,2,348,Hungarian Forint
+en,idr,2,360,Indonesian Rupiah
+en,ils,2,376,Israeli New Shekel
+en,inr,2,356,Indian Rupee
+en,iqd,3,368,Iraqi Dinar
+en,irr,2,364,Iranian Rial
+en,isk,0,352,Icelandic Króna
+en,jmd,2,388,Jamaican Dollar
+en,jod,3,400,Jordanian Dinar
+en,jpy,0,392,Japanese Yen
+en,kes,2,404,Kenyan Shilling
+en,kgs,2,417,Kyrgyzstani Som
+en,khr,2,116,Cambodian Riel
+en,kmf,0,174,Comoro Franc
+en,kpw,2,408,North Korean Won
+en,krw,0,410,South Korean Won
+en,kwd,3,414,Kuwaiti Dinar
+en,kyd,2,136,Cayman Islands Dollar
+en,kzt,2,398,Kazakhstani Tenge
+en,lak,2,418,Lao Kip
+en,lbp,2,422,Lebanese Pound
+en,lkr,2,144,Sri Lankan Rupee
+en,lrd,2,430,Liberian Dollar
+en,lsl,2,426,Lesotho Loti
+en,lyd,3,434,Libyan Dinar
+en,mad,2,504,Moroccan Dirham
+en,mdl,2,498,Moldovan Leu
+en,mga,2,969,Malagasy Ariary
+en,mkd,2,807,Macedonian Denar
+en,mmk,2,104,Myanmar Kyat
+en,mnt,2,496,Mongolian Tögrög
+en,mop,2,446,Macanese Pataca
+en,mru,2,929,Mauritanian Ouguiya
+en,mur,2,480,Mauritian Rupee
+en,mvr,2,462,Maldivian Rufiyaa
+en,mwk,2,454,Malawian Kwacha
+en,mxn,2,484,Mexican Peso
+en,myr,2,458,Malaysian Ringgit
+en,mzn,2,943,Mozambican Metical
+en,nad,2,516,Namibian Dollar
+en,ngn,2,566,Nigerian Naira
+en,nio,2,558,Nicaraguan Córdoba
+en,nok,2,578,Norwegian Krone
+en,npr,2,524,Nepalese Rupee
+en,nzd,2,554,New Zealand Dollar
+en,omr,3,512,Omani Rial
+en,pab,2,590,Panamanian Balboa
+en,pen,2,604,Peruvian Sol
+en,pgk,2,598,Papua New Guinean Kina
+en,php,2,608,Philippine Peso
+en,pkr,2,586,Pakistani Rupee
+en,pln,2,985,Polish Złoty
+en,pyg,0,600,Paraguayan Guaraní
+en,qar,2,634,Qatari Riyal
+en,ron,2,946,Romanian Leu
+en,rsd,2,941,Serbian Dinar
+en,rub,2,643,Russian Ruble
+en,rwf,0,646,Rwandan Franc
+en,sar,2,682,Saudi Riyal
+en,sbd,2,90,Solomon Islands Dollar
+en,scr,2,690,Seychelles Rupee
+en,sdg,2,938,Sudanese Pound
+en,sek,2,752,Swedish Krona
+en,sgd,2,702,Singapore Dollar
+en,shp,2,654,Saint Helena Pound
+en,sle,2,925,Sierra Leonean Leone
+en,sos,2,706,Somalian Shilling
+en,srd,2,968,Surinamese Dollar
+en,ssp,2,728,South Sudanese Pound
+en,stn,2,930,São Tomé and Príncipe dobra
+en,svc,2,222,Salvadoran Colón
+en,syp,2,760,Syrian Pound
+en,szl,2,748,Swazi Lilangeni
+en,thb,2,764,Thai Baht
+en,tjs,2,972,Tajikistani Somoni
+en,tmt,2,934,Turkmenistan Manat
+en,tnd,3,788,Tunisian Dinar
+en,top,2,776,Tongan Paʻanga
+en,try,2,949,Turkish Lira
+en,ttd,2,780,Trinidad and Tobago Dollar
+en,twd,2,901,New Taiwan Dollar
+en,tzs,2,834,Tanzanian Shilling
+en,uah,2,980,Ukrainian Hryvnia
+en,ugx,0,800,Ugandan Shilling
+en,usd,2,840,United States Dollar
+en,uyu,2,858,Uruguayan Peso
+en,uzs,2,860,Uzbekistani Sum
+en,ved,2,926,Venezuelan Digital Bolívar
+en,ves,2,928,Venezuelan Sovereign Bolívar
+en,vnd,0,704,Vietnamese đồng
+en,vuv,0,548,Vanuatu Vatu
+en,wst,2,882,Samoan Tala
+en,xaf,0,950,CFA Franc BEAC
+en,xcd,2,951,East Caribbean Dollar
+en,xcg,2,532,Caribbean Guilder
+en,xof,0,952,CFA Franc BCEAO
+en,xpf,0,953,CFP Franc (franc Pacifique)
+en,yer,2,886,Yemeni Rial
+en,zar,2,710,South African Rand
+en,zmw,2,967,Zambian Kwacha
+en,zwg,2,924,Zimbabwe Gold
