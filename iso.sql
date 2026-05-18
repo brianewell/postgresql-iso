@@ -98,19 +98,19 @@ COMMENT ON COLUMN iso.country_currencies.currency_id IS 'ISO 4217 numeric identi
 -- Import Languages
 DROP TABLE IF EXISTS import_languages;
 CREATE TEMPORARY TABLE import_languages (
-	"in" text NOT NULL CHECK("in" ~ '^[a-z]{2}$'),
+	lang text NOT NULL CHECK(lang ~ '^[a-z]{2}$'),
 	code text NOT NULL CHECK(code ~ '^[a-z]{2}$'),
 	name iso.name
 );
 \copy import_languages FROM 'data/iso.languages.csv' WITH(FORMAT CSV, HEADER MATCH)
 
-WITH import AS (SELECT "in" AS code FROM import_languages UNION SELECT code FROM import_languages ORDER BY code)
+WITH import AS (SELECT lang AS code FROM import_languages UNION SELECT code FROM import_languages ORDER BY code)
 MERGE INTO iso.languages USING import ON languages.code = import.code WHEN NOT MATCHED THEN INSERT (code)VALUES(import.code);
 
 WITH import AS (
 	SELECT objects.language_id AS object_id, languages.language_id, name FROM import_languages
 	JOIN iso.languages objects ON import_languages.code = objects.code
-	JOIN iso.languages ON import_languages."in" = languages.code ORDER BY 1,2
+	JOIN iso.languages ON import_languages.lang = languages.code ORDER BY 1,2
 ) MERGE INTO iso.language_names USING import ON language_names.object_id = import.object_id AND language_names.language_id = import.language_id
 	WHEN NOT MATCHED THEN INSERT (object_id, language_id, name)VALUES(import.object_id, import.language_id, import.name);
 
