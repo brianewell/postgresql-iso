@@ -4,11 +4,13 @@ COMMENT ON SCHEMA iso IS 'Various ISO code tables';
 
 -- Create Name Domain
 CREATE DOMAIN iso.name AS text NOT NULL CONSTRAINT invalid_whitespace CHECK(VALUE = trim(VALUE)) CONSTRAINT invalid_length CHECK(length(VALUE) BETWEEN 1 AND 64);
+CREATE DOMAIN iso.alpha_2 AS text NOT NULL CONSTRAINT invalid_alpha_2_code CHECK(VALUE ~ '^[a-z]{2}$');
+CREATE DOMAIN iso.alpha_3 AS text NOT NULL CONSTRAINT invalid_alpha_3_code CHECK(VALUE ~ '^[a-z]{3}$');
 
 -- Create Languages Table
 CREATE TABLE IF NOT EXISTS iso.languages (
 	language_id smallint PRIMARY KEY GENERATED ALWAYS AS IDENTITY,
-	code        text NOT NULL UNIQUE CHECK(code ~ '^[a-z]{2}$')
+	code        iso.alpha_2
 );
 CLUSTER iso.languages USING languages_pkey;
 COMMENT ON TABLE iso.languages IS 'ISO 639-1 list of languages';
@@ -33,7 +35,7 @@ COMMENT ON COLUMN iso.language_names.name IS 'Name of language object_id as prov
 -- Create Countries Table
 CREATE TABLE IF NOT EXISTS iso.countries (
 	country_id smallint PRIMARY KEY,
-	code       text NOT NULL UNIQUE CHECK(code ~ '^[a-z]{2}$')
+	code       iso.alpha_2
 );
 CLUSTER iso.countries USING countries_pkey;
 COMMENT ON TABLE iso.countries IS 'ISO 3166 list of countries';
@@ -59,7 +61,7 @@ COMMENT ON COLUMN iso.country_names.name IS 'Name of country country_id, as prov
 CREATE TABLE IF NOT EXISTS iso.currencies (
 	currency_id smallint PRIMARY KEY,
 	minor_unit  smallint NOT NULL DEFAULT 0 CHECK(minor_unit BETWEEN 0 AND 4),
-	code        text NOT NULL UNIQUE CHECK(code ~ '^[a-z]{3}$')
+	code        iso.alpha_3
 );
 CLUSTER iso.currencies USING currencies_pkey;
 COMMENT ON TABLE iso.currencies IS 'ISO 4217 list of currencies';
